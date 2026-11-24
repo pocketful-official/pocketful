@@ -3,6 +3,26 @@
 Find music you'll love, keep it in your pocket. The bigger changes of each version, on your
 computer and on your phone.
 
+## [0.18.2] - 2026-11-24
+
+**Faster, and Journeys that keep going.**
+
+### On both
+- **Radios** start in seconds.
+- **Journey** travels: the map follows who's playing.
+- **Genres**: one card everywhere, found in search.
+- **Bring in** is a Discover tab: paste a link anywhere.
+- **Add to playlist** always; Play stays at the top.
+
+Also: every song counts in Your genres, see what Diagnostics keeps, Somewhere new back in New for you, fixes.
+
+### On your phone
+- **Three tabs**, and a new **Android Auto**.
+- **New versions** told with a notification.
+
+### On your computer
+- **Select** bar in one line.
+
 ## [0.18.1] - 2026-11-20
 
 **The map gets its own tab.**
