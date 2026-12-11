@@ -3,6 +3,26 @@
 Find music you'll love, keep it in your pocket. The bigger changes of each version, on your
 computer and on your phone.
 
+## [0.19.0] - 2026-12-10
+
+**Every album, back to where you were, and music made with AI.**
+
+### On both
+- **Artist pages** show every album, top to bottom.
+- **Your genres**: what you listen to and what you have.
+- **Map**: tap a name for its card; add a radio to your library.
+- **Somewhere new**: Go there, or Somewhere else.
+- **Music made with AI** is tagged, and you can hide it.
+- **Back up automatically**, offered from the start.
+
+Also: Journeys don't cross back, quicker search and radios, songs shared from Shazam open in Pocketful, fixes.
+
+### On your computer
+- **Streaming** goes on when the connection drops for a moment.
+
+### On your phone
+- **Android Auto** has Discover.
+
 ## [0.18.2] - 2026-11-24
 
 **Faster, and Journeys that keep going.**
